@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Juros Compostos Pro",
+  "description": "Uma ferramenta avançada e intuitiva para calcular a evolução do seu patrimônio com juros compostos, incluindo gráficos comparativos e tabelas de evolução mensal.",
+  "requestFramePermissions": []
+}
