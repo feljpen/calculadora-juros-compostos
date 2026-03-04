@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# SketchBoard (visual estilo Excalidraw)
 
-# Run and deploy your AI Studio app
+Aplicação de desenho em React + Vite inspirada no visual do Excalidraw.
 
-This contains everything you need to run your app locally.
+## O que tem
+- Barra de ferramentas central (seleção, mão livre, linha, retângulo e elipse)
+- Traço com efeito “rough” (duplo/desalinhado)
+- Painel lateral com cor e espessura
+- Grade de fundo no canvas
+- Ações de desfazer e limpar
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Ct4-kXc7RRx1QFxpOA7DZsU24NRd2WyY
+## Rodar
+```bash
+npm install
+npm run dev
+```
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Build
+```bash
+npm run build
+```
